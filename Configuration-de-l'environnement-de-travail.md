@@ -7,7 +7,9 @@ Node js: v22.18.0, link: https://docs.npmjs.com/downloading-and-installing-node-
 NPM: 11.6.2, link: https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 
 MCD
-<img width="848" height="1200" alt="MCD pizza" src="https://github.com/user-attachments/assets/8e85584e-0c80-42e1-914b-016b77f6f4bb" />
+
+<img width="565" height="800" alt="MCD pizza" src="https://github.com/user-attachments/assets/8e85584e-0c80-42e1-914b-016b77f6f4bb" />
 
 MLD
-<img width="848" height="1200" alt="MLD pizza" src="https://github.com/user-attachments/assets/41241ec0-35b1-41dd-a471-bee17275e906" />
+
+<img width="565" height="800" alt="MLD pizza" src="https://github.com/user-attachments/assets/41241ec0-35b1-41dd-a471-bee17275e906" />
