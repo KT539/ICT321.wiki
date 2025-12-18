@@ -1,3 +1,6 @@
+## **Pour référence uniquement !**
+### Pour recréer le projet dans son état actuel, cf "Installation du projet"
+
 npm install -g express-generator
 
 express --no-view projet_I321
