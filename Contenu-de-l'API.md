@@ -37,4 +37,4 @@
 - DELETE /promotions/id --> Supprime une promotion.
 ---
 
-Dans ce projet, un PATCH aurait probablement été plus adapté qu'un PUT (car on veut pouvoir faire une modification partielle d'un objet potentiellement complexe, pas un remplacemnt complet). Toutefois, le code actuel du projet permet de supporter les deux philosophies: un remplacement total avec PUT si tout l'objet est fourni, ou une modification partielle "PATCH-like" grâce au COALESCE.
+Dans ce projet, un PATCH aurait probablement été plus adapté qu'un PUT (car on veut pouvoir faire une modification partielle d'un objet potentiellement complexe, pas un remplacement complet). Toutefois, le code actuel du projet permet de supporter les deux philosophies: un remplacement total avec PUT si tout l'objet est fourni, ou une modification partielle "PATCH-like" grâce au COALESCE.
