@@ -6,6 +6,8 @@
 
 - GET /pizzas/full --> Liste toutes les pizzas avec leur liste d'ingrédients.
 
+- GET /pizzas/promotions --> Liste les pizzas en promotion (pizza du jour, du mois, autre...)
+
 - GET /pizzas/id --> Récupère une pizza spécifique.
 
 - GET /pizzas/id/ingredients --> Récupère une pizzas spécifique avec sa liste d'ingrédients.
