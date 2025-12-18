@@ -36,7 +36,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
     "created_at": "2025-12-18 08:25:58",
     "updated_at": "2025-12-18 08:25:58"
   }
-]
+]```
 
 ---
 
@@ -113,4 +113,4 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
             }
         ]
     }
-]
+]```
