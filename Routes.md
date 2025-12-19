@@ -591,3 +591,63 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 ]
 ```
 ---
+## Route : Supprimer une pizza
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | DELETE |
+| Chemin        | `/pizzas/id` |
+| Paramètres    | id |
+| Code          | 204 |
+| Description   | Supprime définitivement la pizza correspondant à un id spécifique |
+| Media type    | Aucun |
+
+### Exemple de réponse (204 No Content)
+```json
+[
+{
+    1
+}
+]
+```
+---
+## Route : Supprimer un ingrédient
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | DELETE |
+| Chemin        | `/ingredients/id` |
+| Paramètres    | id |
+| Code          | 204 |
+| Description   | Supprime définitivement l'ingrédient correspondant à un id spécifique |
+| Media type    | Aucun |
+
+### Exemple de réponse (204 No Content)
+```json
+[
+{
+    1
+}
+]
+```
+---
+## Route : Supprimer une promotion
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | DELETE |
+| Chemin        | `/promotions/id` |
+| Paramètres    | id |
+| Code          | 204 |
+| Description   | Supprime définitivement la promotion correspondant à un id spécifique |
+| Media type    | Aucun |
+
+### Exemple de réponse (204 No Content)
+```json
+[
+{
+    1
+}
+]
+```
+---
