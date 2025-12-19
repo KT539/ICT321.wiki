@@ -37,6 +37,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
     "updated_at": "2025-12-18 08:25:58"
   }
 ]
+```
 ---
 ## Route : Lister toutes les pizzas avec leurs ingrédients
 
@@ -108,3 +109,5 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 		   ]
   }
 ]
+```
+---
