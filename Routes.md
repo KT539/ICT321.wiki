@@ -401,7 +401,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
     "ingredientIds": [1, 2, 5]
 }
 ]
-
+```
 ### Exemple de réponse (201 Created)
 ```json
 [
@@ -449,7 +449,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
     "name": "Thon"
 }
 ]
-
+```
 ### Exemple de réponse (201 Created)
 ```json
 [
@@ -481,7 +481,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
     "end_date": "2026-12-01"
 }
 ]
-
+```
 ### Exemple de réponse (201 Created)
 ```json
 [
