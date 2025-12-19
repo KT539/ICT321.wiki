@@ -604,11 +604,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 
 ### Exemple de réponse (204 No Content)
 ```json
-[
-{
-    1
-}
-]
+1
 ```
 ---
 ## Route : Supprimer un ingrédient
@@ -624,11 +620,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 
 ### Exemple de réponse (204 No Content)
 ```json
-[
-{
-    1
-}
-]
+1
 ```
 ---
 ## Route : Supprimer une promotion
@@ -644,10 +636,6 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 
 ### Exemple de réponse (204 No Content)
 ```json
-[
-{
-    1
-}
-]
+1
 ```
 ---
