@@ -197,7 +197,7 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 | Media type    | `application/json` |
 
 ### Exemple de réponse (200 OK)
-json```
+```json
 [
   {
       "id": 5,
@@ -223,7 +223,7 @@ json```
 | Media type    | `application/json` |
 
 ### Exemple de réponse (200 OK)
-json```
+```json
 [
   {
     "id": 5,
@@ -271,7 +271,7 @@ json```
 | Media type    | `application/json` |
 
 ### Exemple de réponse (200 OK)
-json```
+```json
 [
   {
         "id": 5,
@@ -308,7 +308,7 @@ json```
 | Media type    | `application/json` |
 
 ### Exemple de réponse (200 OK)
-json```
+```json
 [
   {
     "id": 7,
@@ -329,7 +329,7 @@ json```
 | Media type    | `application/json` |
 
 ### Exemple de réponse (200 OK)
-json```
+```json
 [
   {
     "id": 7,
@@ -350,7 +350,7 @@ json```
 | Media type    | `application/json` |
 
 ### Exemple de réponse (200 OK)
-json```
+```json
 [
   {
         "id": 3,
@@ -388,7 +388,7 @@ json```
 | Media type    | `application/json` |
 
 ### Exemple de réponse (200 OK)
-json```
+```json
 [
   {
     "id": 3,
