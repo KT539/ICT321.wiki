@@ -317,27 +317,6 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 ]
 ```
 ---
-## Route : Récupérer un ingrédient spécifique
-
-| Critère        | Valeur |
-|---------------|--------|
-| Verbe HTTP    | GET |
-| Chemin        | `/ingredients/id` |
-| Paramètres    | id |
-| Code          | 200 |
-| Description   | Récupère l'ingrédient correspondant à un id spécifique |
-| Media type    | `application/json` |
-
-### Exemple de réponse (200 OK)
-```json
-[
-  {
-    "id": 7,
-    "name": "Miel"
-}
-]
-```
----
 ## Route : Lister toutes les promotions
 
 | Critère        | Valeur |
@@ -396,6 +375,122 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
     "percentage": 15,
     "starting_date": "2024-01-01",
     "end_date": "2026-01-01"
+}
+]
+```
+---
+## Route : Créer une nouvelle pizza
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | POST |
+| Chemin        | `/pizzas` |
+| Paramètres    | Body |
+| Code          | 201 |
+| Description   | Crée une nouvelle pizza avec les informations contenues dans le Body |
+| Media type    | `application/json` |
+
+### Exemple de Body (json)
+```json
+[
+{
+    "name": "Margherita",
+    "description": "Un classique indémodable",
+    "imageUrl": "/images/margherita.jpg",
+    "price": 11,
+    "ingredientIds": [1, 2, 5]
+}
+]
+
+### Exemple de réponse (201 Created)
+```json
+[
+  {
+    "id": 10,
+    "name": "Margherita",
+    "description": "Un classique indémodable",
+    "imageUrl": "/images/margherita.jpg",
+    "price": 11,
+    "created_at": "2025-12-19 14:08:37",
+    "updated_at": "2025-12-19 14:08:37",
+    "ingredients": [
+        {
+            "id": 1,
+            "name": "Tomate"
+        },
+        {
+            "id": 2,
+            "name": "Mozzarella"
+        },
+        {
+            "id": 5,
+            "name": "Basilic"
+        }
+    ]
+}
+]
+```
+---
+## Route : Créer un nouvel ingrédient
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | POST |
+| Chemin        | `/ingredients` |
+| Paramètres    | Body |
+| Code          | 201 |
+| Description   | Crée un nouvel ingrédient avec les informations contenues dans le Body |
+| Media type    | `application/json` |
+
+### Exemple de Body (json)
+```json
+[
+{
+    "name": "Thon"
+}
+]
+
+### Exemple de réponse (201 Created)
+```json
+[
+{
+  "id": 13,
+  "name": "Thon"
+}
+]
+```
+---
+## Route : Créer une nouvelle promotion
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | POST |
+| Chemin        | `/promotions` |
+| Paramètres    | Body |
+| Code          | 201 |
+| Description   | Crée une nouvelle promotion avec les informations contenues dans le Body |
+| Media type    | `application/json` |
+
+### Exemple de Body (json)
+```json
+[
+{
+    "pizza_id": 2,
+    "percentage": 10,
+    "starting_date": "2025-12-12",
+    "end_date": "2026-12-01"
+}
+]
+
+### Exemple de réponse (201 Created)
+```json
+[
+{
+    "id": 6,
+    "pizza_id": 2,
+    "percentage": 10,
+    "starting_date": "2025-12-12",
+    "end_date": "2026-12-01"
 }
 ]
 ```
