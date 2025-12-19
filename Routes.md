@@ -185,3 +185,218 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
     }
 ```
 ---
+## Route : Récupérer une pizza spécifique
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/pizzas/id` |
+| Paramètres    | id |
+| Code          | 200 |
+| Description   | Récupère la pizza correspondant à un id spécifique |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+json```
+[
+  {
+      "id": 5,
+      "name": "Végétarienne",
+      "description": "Le jardin potager sur une pâte croustillante.",
+      "imageUrl": "/images/vegetarienne.jpg",
+      "price": 12.5,
+      "created_at": "2025-12-18 07:57:27",
+      "updated_at": "2025-12-18 07:57:27"
+  }
+]
+```
+---
+## Route : Récupérer une pizza spécifique avec ses ingrédients
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/pizzas/id/ingredients` |
+| Paramètres    | id |
+| Code          | 200 |
+| Description   | Récupère la pizza correspondant à un id spécifique et sa liste d'ingrédients |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+json```
+[
+  {
+    "id": 5,
+    "name": "Végétarienne",
+    "description": "Le jardin potager sur une pâte croustillante.",
+    "imageUrl": "/images/vegetarienne.jpg",
+    "price": 12.5,
+    "created_at": "2025-12-18 07:57:27",
+    "updated_at": "2025-12-18 07:57:27",
+    "ingredients": [
+        {
+            "id": 1,
+            "name": "Tomate"
+        },
+        {
+            "id": 4,
+            "name": "Champignons"
+        },
+        {
+            "id": 5,
+            "name": "Basilic"
+        },
+        {
+            "id": 9,
+            "name": "Olives"
+        },
+        {
+            "id": 10,
+            "name": "Roquette"
+        }
+    ]
+}
+]
+```
+---
+## Route : Lister tous les ingrédients
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/ingredients` |
+| Paramètres    | Aucun |
+| Code          | 200 |
+| Description   | Récupère la liste de tous les ingrédients |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+json```
+[
+  {
+        "id": 5,
+        "name": "Basilic"
+    },
+    {
+        "id": 4,
+        "name": "Champignons"
+    },
+    {
+        "id": 3,
+        "name": "Jambon"
+    },
+    {
+        "id": 2,
+        "name": "Mozzarella"
+    },
+    {
+        "id": 1,
+        "name": "Tomate"
+    }
+]
+```
+---
+## Route : Récupérer un ingrédient spécifique
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/ingredients/id` |
+| Paramètres    | id |
+| Code          | 200 |
+| Description   | Récupère l'ingrédient correspondant à un id spécifique |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+json```
+[
+  {
+    "id": 7,
+    "name": "Miel"
+}
+]
+```
+---
+## Route : Récupérer un ingrédient spécifique
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/ingredients/id` |
+| Paramètres    | id |
+| Code          | 200 |
+| Description   | Récupère l'ingrédient correspondant à un id spécifique |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+json```
+[
+  {
+    "id": 7,
+    "name": "Miel"
+}
+]
+```
+---
+## Route : Lister toutes les promotions
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/promotions` |
+| Paramètres    | Aucun |
+| Code          | 200 |
+| Description   | Récupère la liste de toutes les promotions |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+json```
+[
+  {
+        "id": 3,
+        "pizza_id": 4,
+        "percentage": 15,
+        "starting_date": "2024-01-01",
+        "end_date": "2026-01-01"
+    },
+    {
+        "id": 2,
+        "pizza_id": 3,
+        "percentage": 25,
+        "starting_date": "2024-06-01",
+        "end_date": "2024-12-31"
+    },
+    {
+        "id": 1,
+        "pizza_id": 1,
+        "percentage": 10,
+        "starting_date": "2024-01-01",
+        "end_date": "2025-12-31"
+    }
+]
+```
+---
+## Route : Récupérer une promotion spécifique
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/promotions/id` |
+| Paramètres    | id |
+| Code          | 200 |
+| Description   | Récupère la promotion correspondant à un id spécifique |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+json```
+[
+  {
+    "id": 3,
+    "pizza_id": 4,
+    "percentage": 15,
+    "starting_date": "2024-01-01",
+    "end_date": "2026-01-01"
+}
+]
+```
+---
