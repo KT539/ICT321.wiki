@@ -495,3 +495,99 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 ]
 ```
 ---
+## Route : Modifier une pizza
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | PUT |
+| Chemin        | `/pizzas/id` |
+| Paramètres    | id, Body |
+| Code          | 200 |
+| Description   | Modifie la pizza correspondant à un id spécifique avec les informations contenues dans le Body |
+| Media type    | `application/json` |
+
+### Exemple de Body (json)
+```json
+[
+{
+    "name": "4 saisons",
+    "price": 14
+}
+]
+```
+### Exemple de réponse (200 OK)
+```json
+[
+{
+    "id": 10,
+    "name": "4 saisons",
+    "description": "Un classique indémodable",
+    "imageUrl": null,
+    "price": 14,
+    "created_at": "2025-12-19 14:08:37",
+    "updated_at": "2025-12-19 14:19:09"
+}
+]
+```
+---
+## Route : Modifier un ingrédient
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | PUT |
+| Chemin        | `/ingredients/id` |
+| Paramètres    | id, Body |
+| Code          | 200 |
+| Description   | Modifie l'ingrédient correspondant à un id spécifique avec les informations contenues dans le Body |
+| Media type    | `application/json` |
+
+### Exemple de Body (json)
+```json
+[
+{
+    "name": "Aubergine"
+}
+]
+```
+### Exemple de réponse (200 OK)
+```json
+[
+{
+    "id": 13,
+    "name": "Aubergine"
+}
+]
+```
+---
+## Route : Modifier une promotion
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | PUT |
+| Chemin        | `/promotions/id` |
+| Paramètres    | id, Body |
+| Code          | 200 |
+| Description   | Modifie la promotion correspondant à un id spécifique avec les informations contenues dans le Body |
+| Media type    | `application/json` |
+
+### Exemple de Body (json)
+```json
+[
+{
+    "pizza_id": "3"
+}
+]
+```
+### Exemple de réponse (200 OK)
+```json
+[
+{
+    "id": 6,
+    "pizza_id": 3,
+    "percentage": 10,
+    "starting_date": "2025-12-12",
+    "end_date": "2026-12-01"
+}
+]
+```
+---
