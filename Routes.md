@@ -126,6 +126,33 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 ```json
 [
   {
+        "id": 1,
+        "name": "Margherita",
+        "description": "La classique : tomate, mozzarella et basilic frais.",
+        "imageUrl": "/images/margherita.jpg",
+        "price": 11,
+        "created_at": "2025-12-18 07:57:26",
+        "updated_at": "2025-12-18 07:57:26",
+        "percentage": 10,
+        "starting_date": "2024-01-01",
+        "end_date": "2025-12-31",
+        "promotion_id": 1,
+        "ingredients": [
+            {
+                "id": 1,
+                "name": "Tomate"
+            },
+            {
+                "id": 2,
+                "name": "Mozzarella"
+            },
+            {
+                "id": 5,
+                "name": "Basilic"
+            }
+        ]
+    },
+    {
         "id": 4,
         "name": "Biquette",
         "description": "Le mélange sucré-salé parfait chèvre et miel.",
