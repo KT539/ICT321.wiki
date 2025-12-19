@@ -111,3 +111,50 @@ Il présente les éléments clés : verbe HTTP, chemin, paramètres, code de ré
 ]
 ```
 ---
+## Route : Lister toutes les pizzas en promotion avec leurs ingrédients
+
+| Critère        | Valeur |
+|---------------|--------|
+| Verbe HTTP    | GET |
+| Chemin        | `/pizzas/promotions` |
+| Paramètres    | Aucun |
+| Code          | 200 |
+| Description   | Liste complète des pizzas en promotion avec leurs ingrédients |
+| Media type    | `application/json` |
+
+### Exemple de réponse (200 OK)
+```json
+[
+  {
+        "id": 4,
+        "name": "Biquette",
+        "description": "Le mélange sucré-salé parfait chèvre et miel.",
+        "imageUrl": "/images/biquette.jpg",
+        "price": 15,
+        "created_at": "2025-12-18 07:57:27",
+        "updated_at": "2025-12-18 07:57:27",
+        "percentage": 15,
+        "starting_date": "2024-01-01",
+        "end_date": "2026-01-01",
+        "promotion_id": 3,
+        "ingredients": [
+            {
+                "id": 2,
+                "name": "Mozzarella"
+            },
+            {
+                "id": 6,
+                "name": "Chèvre"
+            },
+            {
+                "id": 7,
+                "name": "Miel"
+            },
+            {
+                "id": 10,
+                "name": "Roquette"
+            }
+        ]
+    }
+```
+---
